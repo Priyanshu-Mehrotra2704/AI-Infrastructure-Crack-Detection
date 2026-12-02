@@ -5,8 +5,6 @@ AI Infrastructure Crack Detection is a Computer Vision based project focused on 
 
 * Bridges
 * Roads
-* Tunnels
-
 
 
 # Objectives
